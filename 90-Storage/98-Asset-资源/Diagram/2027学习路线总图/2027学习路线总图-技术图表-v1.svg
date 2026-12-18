@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 940">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap');
+    text { font-family: 'JetBrains Mono', 'PingFang SC', 'Noto Sans SC', sans-serif; }
+  </style>
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.5"/>
+    </pattern>
+
+    <marker id="arrow-cyan" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrow-emerald" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#34d399"/>
+    </marker>
+    <marker id="arrow-amber" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrow-rose" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#fb7185"/>
+    </marker>
+    <marker id="arrow-violet" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#a78bfa"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#0f172a"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+
+  <!-- ===== Title ===== -->
+  <text x="640" y="38" fill="white" font-size="20" font-weight="700" text-anchor="middle">2027 学习路线总图 · 网络安全 × 人工智能</text>
+  <text x="640" y="60" fill="#94a3b8" font-size="11" text-anchor="middle">线 A 纵向精学打深地基 ｜ 线 B 横向铺《大话计算机》全景</text>
+
+  <!-- ===== GOAL ROW (top) ===== -->
+  <!-- Cybersecurity goal -->
+  <rect x="200" y="80" width="380" height="62" rx="8" fill="rgba(136,19,55,0.35)" stroke="#fb7185" stroke-width="1.8"/>
+  <text x="390" y="106" fill="#fb7185" font-size="15" font-weight="700" text-anchor="middle">🎯 网络安全（C006）</text>
+  <text x="390" y="126" fill="#fecdd3" font-size="11" text-anchor="middle">切入点：Web 安全 / 应用安全（非二进制逆向）</text>
+
+  <!-- AI goal -->
+  <rect x="700" y="80" width="380" height="62" rx="8" fill="rgba(76,29,149,0.35)" stroke="#a78bfa" stroke-width="1.8"/>
+  <text x="890" y="106" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">🎯 人工智能（C002）</text>
+  <text x="890" y="126" fill="#ddd6fe" font-size="11" text-anchor="middle">数据分析 → 机器学习 → 深度学习</text>
+
+  <!-- arrows down from goals -->
+  <line x1="390" y1="142" x2="390" y2="175" stroke="#fb7185" stroke-width="1.5" marker-end="url(#arrow-rose)"/>
+  <line x1="890" y1="142" x2="890" y2="175" stroke="#a78bfa" stroke-width="1.5" marker-end="url(#arrow-violet)"/>
+
+  <!-- ===== FOUNDATION ROW (already have) ===== -->
+  <rect x="100" y="180" width="1080" height="90" rx="10" fill="rgba(6,78,59,0.25)" stroke="#34d399" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <text x="120" y="202" fill="#34d399" font-size="12" font-weight="700">✅ 已有底子（地基）</text>
+
+  <!-- foundation boxes -->
+  <rect x="130" y="212" width="240" height="46" rx="6" fill="rgba(6,78,59,0.4)" stroke="#34d399" stroke-width="1.3"/>
+  <text x="250" y="232" fill="white" font-size="12" font-weight="600" text-anchor="middle">Python 扎实</text>
+  <text x="250" y="249" fill="#a7f3d0" font-size="9" text-anchor="middle">PY001–PY031 · 线程/异步/正则/MySQL/单测</text>
+
+  <rect x="410" y="212" width="240" height="46" rx="6" fill="rgba(6,78,59,0.4)" stroke="#34d399" stroke-width="1.3"/>
+  <text x="530" y="232" fill="white" font-size="12" font-weight="600" text-anchor="middle">线性代数超额</text>
+  <text x="530" y="249" fill="#a7f3d0" font-size="9" text-anchor="middle">LA001–LA029 · 已到 SVD/Fourier/Jordan</text>
+
+  <rect x="690" y="212" width="240" height="46" rx="6" fill="rgba(6,78,59,0.4)" stroke="#fbbf24" stroke-width="1.3"/>
+  <text x="810" y="232" fill="white" font-size="12" font-weight="600" text-anchor="middle">NumPy 进行中</text>
+  <text x="810" y="249" fill="#fde68a" font-size="9" text-anchor="middle">NP001–NP002 · 剩广播/聚合/形状/linalg</text>
+
+  <rect x="970" y="212" width="190" height="46" rx="6" fill="rgba(6,78,59,0.4)" stroke="#34d399" stroke-width="1.3"/>
+  <text x="1065" y="232" fill="white" font-size="12" font-weight="600" text-anchor="middle">Linux 仅安装</text>
+  <text x="1065" y="249" fill="#a7f3d0" font-size="9" text-anchor="middle">LX001 · 无命令行/权限</text>
+
+  <!-- arrows down from foundation to two tracks -->
+  <line x1="500" y1="270" x2="350" y2="310" stroke="#34d399" stroke-width="1.5" marker-end="url(#arrow-emerald)"/>
+  <line x1="780" y1="270" x2="930" y2="310" stroke="#34d399" stroke-width="1.5" marker-end="url(#arrow-emerald)"/>
+
+  <!-- ===== TRACK A (left, deep) ===== -->
+  <rect x="60" y="315" width="720" height="430" rx="12" fill="rgba(8,51,68,0.35)" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="80" y="340" fill="#22d3ee" font-size="15" font-weight="700">▌线 A · 纵向精学（4 个月）</text>
+  <text x="80" y="359" fill="#a5f3fc" font-size="10.5">每模块配系统教材 + 验收标准（能推导 / 能上手 / 能讲给别人听）</text>
+
+  <!-- Month 1 -->
+  <rect x="85" y="380" width="670" height="80" rx="8" fill="rgba(8,51,68,0.5)" stroke="#22d3ee" stroke-width="1.3"/>
+  <text x="105" y="404" fill="#fbbf24" font-size="12" font-weight="700">第 1 月 · 计算机网络</text>
+  <text x="105" y="423" fill="#e0f2fe" font-size="10.5">教材：《计算机网络：自顶向下方法》Kurose &amp; Ross</text>
+  <text x="105" y="441" fill="#94a3b8" font-size="10">验收：徒手画 URL→TCP建连→HTTP→响应 ｜ Wireshark 认三次握手 ｜ 手写 socket 客户端+服务端</text>
+
+  <!-- Month 2 -->
+  <rect x="85" y="470" width="670" height="80" rx="8" fill="rgba(8,51,68,0.5)" stroke="#22d3ee" stroke-width="1.3"/>
+  <text x="105" y="494" fill="#fbbf24" font-size="12" font-weight="700">第 2 月 · 微积分（导数 + 多元）</text>
+  <text x="105" y="513" fill="#e0f2fe" font-size="10.5">教材：Strang《Calculus》导数章 + 3Blue1Brown 补直观</text>
+  <text x="105" y="531" fill="#94a3b8" font-size="10">验收：链式法则推两层网络反向传播 ｜ NumPy 手写梯度下降拟合直线 ｜ 偏导与梯度几何</text>
+
+  <!-- Month 3 -->
+  <rect x="85" y="560" width="670" height="80" rx="8" fill="rgba(8,51,68,0.5)" stroke="#22d3ee" stroke-width="1.3"/>
+  <text x="105" y="584" fill="#fbbf24" font-size="12" font-weight="700">第 3 月 · 概率统计</text>
+  <text x="105" y="603" fill="#e0f2fe" font-size="10.5">教材：Bertsekas《概率导论》前 6 章 / Baron《CS 概率统计》</text>
+  <text x="105" y="621" fill="#94a3b8" font-size="10">验收：MLE 推逻辑回归交叉熵 ｜ 手写贝叶斯分类 ｜ 解释精确率/召回率何时冲突</text>
+
+  <!-- Month 4 -->
+  <rect x="85" y="650" width="325" height="80" rx="8" fill="rgba(8,51,68,0.5)" stroke="#fb7185" stroke-width="1.3"/>
+  <text x="105" y="674" fill="#fbbf24" font-size="12" font-weight="700">第 4 月前 · Web 基础</text>
+  <text x="105" y="693" fill="#fecdd3" font-size="10.5">Burp/Charles 抓包手动构造请求</text>
+  <text x="105" y="711" fill="#94a3b8" font-size="10">手写完整 HTTP 请求 ｜ 同源策略防 CSRF/XSS ｜ 参数位置</text>
+
+  <rect x="430" y="650" width="325" height="80" rx="8" fill="rgba(8,51,68,0.5)" stroke="#fb7185" stroke-width="1.3"/>
+  <text x="450" y="674" fill="#fbbf24" font-size="12" font-weight="700">第 4 月后 · SQL 本身</text>
+  <text x="450" y="693" fill="#fecdd3" font-size="10.5">脱离 PY025 Python 视角，LeetCode SQL 题</text>
+  <text x="450" y="711" fill="#94a3b8" font-size="10">JOIN+子查询+UNION ｜ 读 SQLi payload ｜ 注释符区别</text>
+
+  <!-- Linux穿插 strip -->
+  <rect x="85" y="742" width="670" height="0" fill="none"/>
+
+  <!-- ===== TRACK B (right, broad) ===== -->
+  <rect x="800" y="315" width="420" height="430" rx="12" fill="rgba(76,29,149,0.18)" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="820" y="340" fill="#a78bfa" font-size="15" font-weight="700">▌线 B · 横向全景（每周 2-3h）</text>
+  <text x="820" y="359" fill="#ddd6fe" font-size="10.5">《大话计算机》CI001–CI022 · 不阻塞主攻，慢慢铺</text>
+
+  <!-- B tier 1 -->
+  <rect x="820" y="375" width="380" height="200" rx="8" fill="rgba(30,41,59,0.6)" stroke="#64748b" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="835" y="397" fill="#94a3b8" font-size="11.5" font-weight="700">📘 先读 CI 概览，用到再精学</text>
+  <text x="835" y="418" fill="#cbd5e1" font-size="10">数字电路 CI002/003 · 模拟电路（停在听过）</text>
+  <text x="835" y="437" fill="#cbd5e1" font-size="10">组成原理 CI004/005/006/008</text>
+  <text x="835" y="456" fill="#cbd5e1" font-size="10">体系结构 CI007/010/011（流水线/缓存/多核）</text>
+  <text x="835" y="475" fill="#cbd5e1" font-size="10">图形学 CI015 · 超算 CI016</text>
+  <text x="835" y="494" fill="#cbd5e1" font-size="10">信号系统 CI014 沾边 · 存储 CI010/013</text>
+  <text x="835" y="520" fill="#64748b" font-size="9.5" font-style="italic">判断：对"看懂漏洞 / 跑通模型"不阻塞</text>
+  <text x="835" y="545" fill="#64748b" font-size="9.5" font-style="italic">真撞到该领域 → 换专门教材开 CB 分支</text>
+
+  <!-- B tier 2 -->
+  <rect x="820" y="588" width="380" height="145" rx="8" fill="rgba(76,29,149,0.25)" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="835" y="610" fill="#a78bfa" font-size="11.5" font-weight="700">📗 概览 + 专门教材精学（跟主攻对齐）</text>
+  <text x="835" y="632" fill="#ddd6fe" font-size="10">操作系统 CI017-020 → CB004（OS001原理+OS002-Linux）</text>
+  <text x="835" y="651" fill="#ddd6fe" font-size="10">网络/通信 → 待建 CB 分支（线 A 第 1 月主攻）</text>
+  <text x="835" y="670" fill="#ddd6fe" font-size="10">ML/AI CI022 → C002（2027 主攻）</text>
+  <text x="835" y="700" fill="#a78bfa" font-size="10" font-style="italic">已在精学：Python（PY）、线性代数（LA）</text>
+
+  <!-- ===== REVIEW ROW (bottom) ===== -->
+  <rect x="60" y="770" width="1160" height="145" rx="10" fill="rgba(120,53,15,0.25)" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="80" y="795" fill="#fbbf24" font-size="14" font-weight="700">🔁 现有底子复习（一周，先自测再翻笔记）</text>
+
+  <rect x="80" y="808" width="360" height="90" rx="6" fill="rgba(120,53,15,0.3)" stroke="#fbbf24" stroke-width="1"/>
+  <text x="95" y="829" fill="white" font-size="11" font-weight="600">🔴 Python 进阶 PY014–PY031</text>
+  <text x="95" y="848" fill="#fde68a" font-size="9.5">装饰器/类MRO/异常顺序/正则/三种并发</text>
+  <text x="95" y="867" fill="#fde68a" font-size="9.5">自测：能不查书写出来才算过</text>
+  <text x="95" y="887" fill="#94a3b8" font-size="9">Day 1-2 · 每篇 10 分钟</text>
+
+  <rect x="460" y="808" width="360" height="90" rx="6" fill="rgba(120,53,15,0.3)" stroke="#fbbf24" stroke-width="1"/>
+  <text x="475" y="829" fill="white" font-size="11" font-weight="600">🔴 线代核心 8 篇</text>
+  <text x="475" y="848" fill="#fde68a" font-size="9.5">LA002/005/011/015/016/020/023/024</text>
+  <text x="475" y="867" fill="#fde68a" font-size="9.5">投影矩阵几何图 · SVD 三矩阵含义</text>
+  <text x="475" y="887" fill="#94a3b8" font-size="9">Day 3 · Jordan/Fourier/复矩阵先放</text>
+
+  <rect x="840" y="808" width="360" height="90" rx="6" fill="rgba(120,53,15,0.3)" stroke="#fbbf24" stroke-width="1"/>
+  <text x="855" y="829" fill="white" font-size="11" font-weight="600">🟡 NumPy + CI001</text>
+  <text x="855" y="848" fill="#fde68a" font-size="9.5">默写 NumPy 常用操作，准备接 NP003 广播</text>
+  <text x="855" y="867" fill="#fde68a" font-size="9.5">CI001 冯诺依曼五大部件 10 分钟翻完</text>
+  <text x="855" y="887" fill="#94a3b8" font-size="9">Day 4-5 · 查漏补缺</text>
+
+  <!-- Linux穿插 annotation on track A -->
+  <text x="420" y="762" fill="#fbbf24" font-size="9.5" font-style="italic" text-anchor="middle">↳ Linux 命令行穿插全程：每天 30 分钟实操（鸟哥私房菜当手册查）</text>
+</svg>
